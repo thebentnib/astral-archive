@@ -121,11 +121,11 @@ Publication was an organizational and engineering milestone, not a software rele
 
 | PR | Contribution and outcome |
 |---|---|
-| [#1 — Technical baseline](https://github.com/Kaim-h/astral-archive/pull/1) | Integrated the reviewed source and technical documentation. |
-| [#2 — Architecture baseline](https://github.com/Kaim-h/astral-archive/pull/2) | Clarified accepted Archive contracts and evidence; integrated into #1 before main. |
-| [#7 — Licensing and attribution](https://github.com/Kaim-h/astral-archive/pull/7) | Established GPL-3.0-or-later software licensing and CC BY 4.0 original artwork/documentation licensing, subject to applicable rights and third-party terms. |
-| [#8 — Publication preflight](https://github.com/Kaim-h/astral-archive/pull/8) | Established contributor safeguards for public content, assets, provenance and metadata. |
-| [#9 — Baseline reconciliation](https://github.com/Kaim-h/astral-archive/pull/9) | Reconciled the verified public baseline with continuing technical topics and outstanding checks. |
+| [#1 — Technical baseline](https://github.com/thebentnib/astral-archive/pull/1) | Integrated the reviewed source and technical documentation. |
+| [#2 — Architecture baseline](https://github.com/thebentnib/astral-archive/pull/2) | Clarified accepted Archive contracts and evidence; integrated into #1 before main. |
+| [#7 — Licensing and attribution](https://github.com/thebentnib/astral-archive/pull/7) | Established GPL-3.0-or-later software licensing and CC BY 4.0 original artwork/documentation licensing, subject to applicable rights and third-party terms. |
+| [#8 — Publication preflight](https://github.com/thebentnib/astral-archive/pull/8) | Established contributor safeguards for public content, assets, provenance and metadata. |
+| [#9 — Baseline reconciliation](https://github.com/thebentnib/astral-archive/pull/9) | Reconciled the verified public baseline with continuing technical topics and outstanding checks. |
 
 The public baseline passed its named offline JavaScript, Chromium and offscreen Qt Quick checks. Earlier failed infrastructure attempts and the actual target desktop gate remain documented.
 
@@ -137,17 +137,17 @@ The first public corrective and external-review topics strengthened existing beh
 
 | PR | Contribution and outcome |
 |---|---|
-| [#4 — Audit corrections](https://github.com/Kaim-h/astral-archive/pull/4) | Integrated AUD-16–21 fixes, including external-service parsing, visual carry cues, safe identifier lookup, cradle geometry and an intermittent browser regression. |
-| [#10 — Regression guidance](https://github.com/Kaim-h/astral-archive/pull/10) | Turned those corrections into reusable verification guidance; retained unresolved causal uncertainty. |
-| [#11 — External-review integration](https://github.com/Kaim-h/astral-archive/pull/11) | Integrated guarded desktop theme persistence, bounded startup recovery for theme and Veranda, and documentation reconciliation. |
-| [#12 — Reference repair](https://github.com/Kaim-h/astral-archive/pull/12) | Reduced routine documentation reading while preserving historical checkpoint records; merged into #11. |
-| [#13 — Theme recovery](https://github.com/Kaim-h/astral-archive/pull/13) | Added guarded returned operations and independent readback of persisted theme; merged into #11. |
-| [#14 — Startup recovery](https://github.com/Kaim-h/astral-archive/pull/14) | Added bounded read deadlines, late-result protection and protected manual-only Veranda behavior after preference timeout; merged into #11. |
-| [#16 — External-review closeout](https://github.com/Kaim-h/astral-archive/pull/16) | Recorded integrated decisions, verification limits and native acceptance checklist; merged into #11. |
-| [#6 — Architecture review](https://github.com/Kaim-h/astral-archive/pull/6) | Consolidated architectural advice, source mapping and maintainability lessons without imposing a new runtime architecture. |
-| [#17 — Research recovery](https://github.com/Kaim-h/astral-archive/pull/17) | Restored 25 earlier HTML studies and four research notes, retaining source provenance and avoiding duplicate copies. |
+| [#4 — Audit corrections](https://github.com/thebentnib/astral-archive/pull/4) | Integrated AUD-16–21 fixes, including external-service parsing, visual carry cues, safe identifier lookup, cradle geometry and an intermittent browser regression. |
+| [#10 — Regression guidance](https://github.com/thebentnib/astral-archive/pull/10) | Turned those corrections into reusable verification guidance; retained unresolved causal uncertainty. |
+| [#11 — External-review integration](https://github.com/thebentnib/astral-archive/pull/11) | Integrated guarded desktop theme persistence, bounded startup recovery for theme and Veranda, and documentation reconciliation. |
+| [#12 — Reference repair](https://github.com/thebentnib/astral-archive/pull/12) | Reduced routine documentation reading while preserving historical checkpoint records; merged into #11. |
+| [#13 — Theme recovery](https://github.com/thebentnib/astral-archive/pull/13) | Added guarded returned operations and independent readback of persisted theme; merged into #11. |
+| [#14 — Startup recovery](https://github.com/thebentnib/astral-archive/pull/14) | Added bounded read deadlines, late-result protection and protected manual-only Veranda behavior after preference timeout; merged into #11. |
+| [#16 — External-review closeout](https://github.com/thebentnib/astral-archive/pull/16) | Recorded integrated decisions, verification limits and native acceptance checklist; merged into #11. |
+| [#6 — Architecture review](https://github.com/thebentnib/astral-archive/pull/6) | Consolidated architectural advice, source mapping and maintainability lessons without imposing a new runtime architecture. |
+| [#17 — Research recovery](https://github.com/thebentnib/astral-archive/pull/17) | Restored 25 earlier HTML studies and four research notes, retaining source provenance and avoiding duplicate copies. |
 
-These integrations did not establish native Quickshell service behavior, actual filesystem safety or full desktop acceptance. Veranda's write-confirmation limitation remains a bounded follow-up. The continuing [audit ledger #3](https://github.com/Kaim-h/astral-archive/pull/3) is distinct from merged corrective code.
+These integrations did not establish native Quickshell service behavior, actual filesystem safety or full desktop acceptance. Veranda's write-confirmation limitation remains a bounded follow-up. The continuing [audit ledger #3](https://github.com/thebentnib/astral-archive/pull/3) is distinct from merged corrective code.
 
 **Read more:** [correction record](STABLE_MAIN_BUGFIXES_3.md), [regression verification](REGRESSION_VERIFICATION.md), [external-review evidence](CURRENT_STATE.md#external-review-integration), [architecture advisory](../architecture/ARCHIVE_INTERDEVELOPMENT_REVIEW_2026-11-24.md), [recovered research index](../research/prototypes/2026-11-20/ZIP_IMPORTED_SOURCES.md).
 
@@ -157,22 +157,22 @@ The next design phase expanded individual storage units into a coherent architec
 
 | PR | Contribution and outcome |
 |---|---|
-| [#5 — B8 architectural design](https://github.com/Kaim-h/astral-archive/pull/5) | Produced the frozen S20 design/reference baseline. Its work reached main through the reconciled #18 integration, not a second independent native implementation. |
-| [#18 — Design integration](https://github.com/Kaim-h/astral-archive/pull/18) | Integrated the design contract and implementation handoff with the updated public main, preserving the original research references. |
-| [#20 — CI efficiency](https://github.com/Kaim-h/astral-archive/pull/20) | Reduced duplicate CI runs and Chromium setup work while retaining the regression commands and required verification scope. |
+| [#5 — B8 architectural design](https://github.com/thebentnib/astral-archive/pull/5) | Produced the frozen S20 design/reference baseline. Its work reached main through the reconciled #18 integration, not a second independent native implementation. |
+| [#18 — Design integration](https://github.com/thebentnib/astral-archive/pull/18) | Integrated the design contract and implementation handoff with the updated public main, preserving the original research references. |
+| [#20 — CI efficiency](https://github.com/thebentnib/astral-archive/pull/20) | Reduced duplicate CI runs and Chromium setup work while retaining the regression commands and required verification scope. |
 
-At this snapshot, main after #20 was `494b0f8493adbf072884ee0fd5906a6a8c69240b`; [CI 45750244590](https://github.com/Kaim-h/astral-archive/actions/runs/45750244590) passed all three jobs. At that earlier checkpoint, the integrated design preceded native implementation.
+At this snapshot, main after #20 was `494b0f8493adbf072884ee0fd5906a6a8c69240b`; [CI 45750244590](https://github.com/thebentnib/astral-archive/actions/runs/45750244590) passed all three jobs. At that earlier checkpoint, the integrated design preceded native implementation.
 
 **Read more:** [B8 product contract](../product/B8_SPATIAL_ARCHIVE.md), [S20 reference matrix](../research/prototypes/2026-11-24/b8/S20_REFERENCE_MATRIX.md), [implementation handoff](B8_IMPLEMENTATION_HANDOFF.md), [CI efficiency record](CI_EXECUTION_EFFICIENCY.md).
 
-Native development then integrated the hierarchy in six stages, moving from explicit spatial roots and shared support/ownership to furnished Shelf/Cubby views, physical Room projections, the Map Room and shared openings, contextual appearance and integrated verification. The geometry policies were versioned explicitly; expanded appearance selected a conditional v6 checkpoint rather than silently redefining older formats. The team retained failed native runs, corrected actual input-routing and test-fixture problems, and obtained targeted independent visual and engineering acceptance. Final [N6a–d CI 46071612984](https://github.com/Kaim-h/astral-archive/actions/runs/46071612984) passed 15,105 shared assertions and 50 Shelf passes, plus separate v6 restart processes. [PR #19](https://github.com/Kaim-h/astral-archive/pull/19) merged at `6c8c90733b43d24ce66aea3eba4c330c48644ad8`. This completes the isolated synthetic B8 implementation at its accepted scope, not actual target desktop or production acceptance. See [integrated implementation](B8_INTEGRATED_IMPLEMENTATION.md) for evidence, limitations and deferred refinements.
+Native development then integrated the hierarchy in six stages, moving from explicit spatial roots and shared support/ownership to furnished Shelf/Cubby views, physical Room projections, the Map Room and shared openings, contextual appearance and integrated verification. The geometry policies were versioned explicitly; expanded appearance selected a conditional v6 checkpoint rather than silently redefining older formats. The team retained failed native runs, corrected actual input-routing and test-fixture problems, and obtained targeted independent visual and engineering acceptance. Final [N6a–d CI 46071612984](https://github.com/thebentnib/astral-archive/actions/runs/46071612984) passed 15,105 shared assertions and 50 Shelf passes, plus separate v6 restart processes. [PR #19](https://github.com/thebentnib/astral-archive/pull/19) merged at `6c8c90733b43d24ce66aea3eba4c330c48644ad8`. This completes the isolated synthetic B8 implementation at its accepted scope, not actual target desktop or production acceptance. See [integrated implementation](B8_INTEGRATED_IMPLEMENTATION.md) for evidence, limitations and deferred refinements.
 
 ## 8. Continuing work after B8 integration
 
 | PR | Purpose |
 |---|---|
-| [#3 — Audit backlog](https://github.com/Kaim-h/astral-archive/pull/3) | Continuing independent defect and regression record, separate from implementation topics. |
-| [#21 — Documentation preparation](https://github.com/Kaim-h/astral-archive/pull/21) | Visitor-facing README, milestone roadmap, PR documentation standards and canonical B8 documentation reconciliation after integration, issue workflow proposal and this history. |
+| [#3 — Audit backlog](https://github.com/thebentnib/astral-archive/pull/3) | Continuing independent defect and regression record, separate from implementation topics. |
+| [#21 — Documentation preparation](https://github.com/thebentnib/astral-archive/pull/21) | Visitor-facing README, milestone roadmap, PR documentation standards and canonical B8 documentation reconciliation after integration, issue workflow proposal and this history. |
 
 These entries describe continuing topics, not claims of completion. The earlier history remains distinct from future plans for Archive refinement, real file management, desktop quality of life and production integration.
 

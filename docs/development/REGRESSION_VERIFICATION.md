@@ -2,7 +2,7 @@
 
 Practical guidance supplementing [contributor requirements](../../CONTRIBUTING.md), the [development workflow](../development.md) and [topic handoff](TOPIC_WORKFLOW_AND_HANDOFF.md). These safeguards describe engineering and evidence practices, not new product behavior, architecture decisions or mandatory approval gates. Apply them to the affected contract; do not impose a particular implementation on unrelated components.
 
-The examples come from the integrated AUD-16–21 corrections in [PR #4](https://github.com/Kaim-h/astral-archive/pull/4). The [correction record](STABLE_MAIN_BUGFIXES_3.md) preserves exact historical failures, final revisions, CI and evidence limitations. Do not reopen a verified correction without evidence or infer that a historical prototype defect exists in a different implementation.
+The examples come from the integrated AUD-16–21 corrections in [PR #4](https://github.com/thebentnib/astral-archive/pull/4). The [correction record](STABLE_MAIN_BUGFIXES_3.md) preserves exact historical failures, final revisions, CI and evidence limitations. Do not reopen a verified correction without evidence or infer that a historical prototype defect exists in a different implementation.
 
 ## Design a meaningful regression
 

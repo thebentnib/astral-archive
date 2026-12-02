@@ -38,7 +38,7 @@ The owner approves direction, priority and implementation scope. The Secretary c
 
 ## Proposed Bugfinder transition
 
-Preserve the existing [audit ledger PR #3](https://github.com/Kaim-h/astral-archive/pull/3) as historical evidence. After separate owner authorization and coordination with the Bugfinder and Secretary:
+Preserve the existing [audit ledger PR #3](https://github.com/thebentnib/astral-archive/pull/3) as historical evidence. After separate owner authorization and coordination with the Bugfinder and Secretary:
 
 1. Inventory outstanding findings against exact current source and correction/verification records; distinguish confirmed defects, suspected defects and risks.
 2. Migrate only unresolved independently actionable findings, retaining audit IDs, severity, exact evidence, negative results, uncertainty, dependencies and links to the original ledger and corrective PRs.

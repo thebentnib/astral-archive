@@ -8,8 +8,8 @@ This is a milestone dependency sequence, not a release schedule or authorization
 |---|---|
 | Desktop foundations | Source integrated: illustrated launcher, Capsule, Utility Shelf, Veranda and Gallery. Actual desktop validation outstanding. |
 | B6–B7 Archive foundations | Integrated isolated native study: scroll physics, recursive mixed cubbies, file representation assets, Scroll Case and synthetic checkpoint/Undo. |
-| B8 spatial design | S20 specification integrated through [PR #18](https://github.com/Kaim-h/astral-archive/pull/18); [contract](product/B8_SPATIAL_ARCHIVE.md), [handoff](development/B8_IMPLEMENTATION_HANDOFF.md). |
-| B8 native N1–N6 | Integrated isolated synthetic implementation and automated N6a–d verification through [PR #19](https://github.com/Kaim-h/astral-archive/pull/19). [Implementation and evidence](development/B8_INTEGRATED_IMPLEMENTATION.md); not released or target-native accepted. |
+| B8 spatial design | S20 specification integrated through [PR #18](https://github.com/thebentnib/astral-archive/pull/18); [contract](product/B8_SPATIAL_ARCHIVE.md), [handoff](development/B8_IMPLEMENTATION_HANDOFF.md). |
+| B8 native N1–N6 | Integrated isolated synthetic implementation and automated N6a–d verification through [PR #19](https://github.com/thebentnib/astral-archive/pull/19). [Implementation and evidence](development/B8_INTEGRATED_IMPLEMENTATION.md); not released or target-native accepted. |
 | B8 documentation reconciliation and refinement | Canonical documentation reconciliation in #21; separately authorized future customization/refinement work. |
 | Target desktop validation | Actual Fedora/Hyprland/Quickshell bring-up gate (distinct from B8-N4 Map Room); mandatory before production enablement. Retain KDE/TTY recovery and manual launch. |
 | Later file Archive work | Index and explicit-root indexing/reconciliation, safe real file operations, production layout persistence and shell wiring under separately authorized scope. No backend or destructive-operation policy assumed. |

@@ -4,7 +4,7 @@ For a readable retrospective of major phases and public PRs, see [development hi
 
 ## Relocation map — November 25, 2026
 
-Source revision: [`6c263d9e149869506fffde4746e95e9936d9a0f0`](https://github.com/Kaim-h/astral-archive/tree/6c263d9e149869506fffde4746e95e9936d9a0f0). Ranges are inclusive in that exact source revision.
+Source revision: [`6c263d9e149869506fffde4746e95e9936d9a0f0`](https://github.com/thebentnib/astral-archive/tree/6c263d9e149869506fffde4746e95e9936d9a0f0). Ranges are inclusive in that exact source revision.
 
 | Original source | Destination |
 |---|---|
@@ -17,7 +17,7 @@ Source revision: [`6c263d9e149869506fffde4746e95e9936d9a0f0`](https://github.com
 | ACTIVE_WORK.md lines 68–191 | [N3r1 active-work checkpoints](ACTIVE_WORK_N3R1_CHECKPOINTS.md), including owner decisions, material controls, interaction fixes, structural editing and restart/visual verification. |
 | ACTIVE_WORK.md lines 192–221 | Same B7-N2 checkpoint 2a onward above; not duplicated. |
 
-Both historical bodies retain the original prose and sequence except rebased relative Markdown links. Reconstruct the ACTIVE_WORK sequence by reading shared initial sections, the unique N3r1 record, then shared final sections. Original immutable sources: [CURRENT_STATE](https://github.com/Kaim-h/astral-archive/blob/6c263d9e149869506fffde4746e95e9936d9a0f0/docs/development/CURRENT_STATE.md), [ACTIVE_WORK](https://github.com/Kaim-h/astral-archive/blob/6c263d9e149869506fffde4746e95e9936d9a0f0/docs/development/ACTIVE_WORK.md). Source-era inline paths and names refer to original context.
+Both historical bodies retain the original prose and sequence except rebased relative Markdown links. Reconstruct the ACTIVE_WORK sequence by reading shared initial sections, the unique N3r1 record, then shared final sections. Original immutable sources: [CURRENT_STATE](https://github.com/thebentnib/astral-archive/blob/6c263d9e149869506fffde4746e95e9936d9a0f0/docs/development/CURRENT_STATE.md), [ACTIVE_WORK](https://github.com/thebentnib/astral-archive/blob/6c263d9e149869506fffde4746e95e9936d9a0f0/docs/development/ACTIVE_WORK.md). Source-era inline paths and names refer to original context.
 
 ## Earlier and related evidence
 

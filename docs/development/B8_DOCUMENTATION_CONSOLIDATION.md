@@ -1,8 +1,8 @@
 # B8 documentation consolidation — integration reconciliation
 
-Scope: documentation-only PR #21, following merged [PR #19](https://github.com/Kaim-h/astral-archive/pull/19). Main `6c8c90733b43d24ce66aea3eba4c330c48644ad8`, same tree as final candidate and verified CI merge checkout. [Post-merge CI 46076867994](https://github.com/Kaim-h/astral-archive/actions/runs/46076867994) passed all three jobs. No runtime, schema, asset or workflow changes authorized.
+Scope: documentation-only PR #21, following merged [PR #19](https://github.com/thebentnib/astral-archive/pull/19). Main `6c8c90733b43d24ce66aea3eba4c330c48644ad8`, same tree as final candidate and verified CI merge checkout. [Post-merge CI 46076867994](https://github.com/thebentnib/astral-archive/actions/runs/46076867994) passed all three jobs. No runtime, schema, asset or workflow changes authorized.
 
-The original preparation checklist remains available in [the pinned preparation revision](https://github.com/Kaim-h/astral-archive/blob/002432b2c0c9c4c17e4920d1c7a29ef5ff7dc85a/docs/development/B8_DOCUMENTATION_CONSOLIDATION.md). The [integrated implementation guide](B8_INTEGRATED_IMPLEMENTATION.md) is the canonical source/evidence bridge; retain detailed stage ledgers rather than rewrite candidate-era history.
+The original preparation checklist remains available in [the pinned preparation revision](https://github.com/thebentnib/astral-archive/blob/002432b2c0c9c4c17e4920d1c7a29ef5ff7dc85a/docs/development/B8_DOCUMENTATION_CONSOLIDATION.md). The [integrated implementation guide](B8_INTEGRATED_IMPLEMENTATION.md) is the canonical source/evidence bridge; retain detailed stage ledgers rather than rewrite candidate-era history.
 
 | Area | Reconciliation |
 |---|---|
