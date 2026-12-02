@@ -1,6 +1,6 @@
 # CI execution efficiency — initial rollout
 
-Owner-requested efficiency work, independent of B8 runtime implementation. Baseline integrated main `be644bfcf6171954eca5fb6e8206d9af9a86cfb5`; observed B8 candidate `b62d3090b5751038b34050bf73f64c54cfad45be`. [PR run 45748832502](https://github.com/Kaim-h/astral-archive/actions/runs/45748832502) passed all three jobs. [Push run 45748826638](https://github.com/Kaim-h/astral-archive/actions/runs/45748826638) was still running during measurement.
+Owner-requested efficiency work, independent of B8 runtime implementation. Baseline integrated main `be644bfcf6171954eca5fb6e8206d9af9a86cfb5`; observed B8 candidate `b62d3090b5751038b34050bf73f64c54cfad45be`. [PR run 45748832502](https://github.com/thebentnib/astral-archive/actions/runs/45748832502) passed all three jobs. [Push run 45748826638](https://github.com/thebentnib/astral-archive/actions/runs/45748826638) was still running during measurement.
 
 | Job or step | Successful PR | Duplicate push |
 | --- | ---: | ---: |
@@ -22,7 +22,7 @@ The two slow setup steps consumed 485 s, excluding assertions and other work. Ne
 
 ## Acceptance and measurement
 
-Initial WP-08 changes integrated through [PR #20](https://github.com/Kaim-h/astral-archive/pull/20) at main `494b0f8493adbf072884ee0fd5906a6a8c69240b`; [post-merge CI 45750244590](https://github.com/Kaim-h/astral-archive/actions/runs/45750244590) passed all three jobs. This establishes integrated policy and successful main verification, not completion of every rollout observation below or a measured future speedup. Further efficiency proposals remain advisory.
+Initial WP-08 changes integrated through [PR #20](https://github.com/thebentnib/astral-archive/pull/20) at main `494b0f8493adbf072884ee0fd5906a6a8c69240b`; [post-merge CI 45750244590](https://github.com/thebentnib/astral-archive/actions/runs/45750244590) passed all three jobs. This establishes integrated policy and successful main verification, not completion of every rollout observation below or a measured future speedup. Further efficiency proposals remain advisory.
 
 Confirm the candidate PR automatically starts and all three unchanged job names succeed with actual tests, PNG generation and capture checks. The first branch push may still use old trigger behavior until integration. Inspect exact-head checkout and artifact evidence. After owner merge, confirm full main CI; reconcile B8's workflow additions against integrated main using a normal merge, not a replacement. Verify subsequent PR synchronization starts one full logic workflow, obsolete same-PR work can be superseded, and manual branch dispatch works. No claim of completed rollout until those events are observed.
 

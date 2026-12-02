@@ -20,7 +20,7 @@ I establish the creative vision, design requirements and development priorities,
 
 The public main branch contains the desktop shell and isolated native Archive studies, including simulated scroll physics, mixed furnished cubbies, Scroll Case transport and synthetic checkpoint Save/Load. The Archive is not yet connected to the production shell or real filesystem operations.
 
-The B8 Shelf, Room and Map Room implementation is now integrated through [PR #19](https://github.com/Kaim-h/astral-archive/pull/19), including contextual arrangement, customization and explicit synthetic checkpoint persistence. The reviewed implementation passed JavaScript, Chromium and offscreen Qt Quick verification, including separate v6 checkpoint restart processes. Actual target Linux desktop validation remains outstanding.
+The B8 Shelf, Room and Map Room implementation is now integrated through [PR #19](https://github.com/thebentnib/astral-archive/pull/19), including contextual arrangement, customization and explicit synthetic checkpoint persistence. The reviewed implementation passed JavaScript, Chromium and offscreen Qt Quick verification, including separate v6 checkpoint restart processes. Actual target Linux desktop validation remains outstanding.
 
 [Current implementation](docs/development/CURRENT_STATE.md) · [Active development](docs/development/ACTIVE_WORK.md) · [Roadmap](docs/archive-roadmap.md) · [Development history](docs/development/DEVELOPMENT_HISTORY.md) · [Documentation](docs/README.md)
 
@@ -72,7 +72,7 @@ This is a broad milestone overview, not a release schedule or fixed implementati
 
 ## Contributing
 
-Suggestions, questions and artistic inspiration are welcome in [Discussions](https://github.com/Kaim-h/astral-archive/discussions).
+Suggestions, questions and artistic inspiration are welcome in [Discussions](https://github.com/thebentnib/astral-archive/discussions).
 
 You don't need to know how to code to contribute. Illustration, typography, architecture and visual design are all important parts of Astral Archive.
 
